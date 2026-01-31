@@ -20,9 +20,9 @@ class Login extends StatelessWidget {
             Text("FATHER OF NATION"),
             Divider(color: Colors.white,thickness: 5,indent: 140,endIndent: 140,),
             SizedBox(height: 10,),
-            SizedBox(child: Card(color: Colors.white,child: Row(children: [ SizedBox(width: 5,),Icon(Icons.phone,color: Colors.cyan,),SizedBox(width: 15,) ,Text("+91 7856341632")],),), height: 50,width: 300,),
+            SizedBox(height: 50,width: 300,child: Card(color: Colors.white,child: Row(children: [ SizedBox(width: 5,),Icon(Icons.phone,color: Colors.cyan,),SizedBox(width: 15,) ,Text("+91 7856341632")],),),),
             SizedBox(height: 10,),
-            SizedBox(child: Card(color: Colors.white,child: Row(children: [ SizedBox(width: 5,),Icon(Icons.mail,color: Colors.cyan,), SizedBox(width: 15,),Text("ripgandhi@hotmail.com")],),), height: 50,width: 300,)
+            SizedBox(height: 50,width: 300,child: Card(color: Colors.white,child: Row(children: [ SizedBox(width: 5,),Icon(Icons.mail,color: Colors.cyan,), SizedBox(width: 15,),Text("ripgandhi@hotmail.com")],),),)
           ], 
         ), 
       ),
